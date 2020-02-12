@@ -1,1 +1,1 @@
-þetta er fyrir verkefni 2
+https://www.youtube.com/watch?v=KD6y-fkSj_o&feature=youtu.be&hd=1
