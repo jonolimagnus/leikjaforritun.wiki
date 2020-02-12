@@ -1,0 +1,1 @@
+þetta er fyrir verkefni 2
