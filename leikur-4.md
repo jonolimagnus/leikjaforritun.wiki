@@ -1,0 +1,1 @@
+í þessum leik er hægt að labba um svæði sem inni heldur tré fjöll og vatn þú þarft að safna peningum til að vinna og þú getur skotið spengitunnur til gamans
