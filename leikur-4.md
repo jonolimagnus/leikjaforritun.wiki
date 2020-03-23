@@ -1,1 +1,1 @@
-í þessum leik er hægt að labba um svæði sem inni heldur tré fjöll og vatn þú þarft að safna peningum til að vinna og þú getur skotið spengitunnur sem telur upp sit eigið stig það er lýka óvinur sem er á svæðinnu
+í þessum leik er hægt að labba um svæði sem inni heldur tré fjöll og vatn þú þarft að safna peningum til að vinna og þú getur skotið spengitunnur sem telur upp sit eigið stig það er lýka óvinur sem er á svæðinnu en fæ hann ekki til að elta mig eða drepa mig líke er ekki viss hvernig eg ðá að setja stiginn saman það sem eg reyni endar í villum
