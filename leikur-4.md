@@ -1,0 +1,1 @@
+/etta ver[ur 2d platformer eikur sem leyfir þér að hoppa og safna penningi
